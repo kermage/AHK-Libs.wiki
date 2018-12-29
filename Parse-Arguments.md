@@ -4,6 +4,8 @@
 ```autohotkey
 #Include ParseArguments.ahk
 
+argv := ParseArguments()
+
 For key, value in argv
     MsgBox %key% = %value%
 
