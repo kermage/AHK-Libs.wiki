@@ -5,9 +5,10 @@
 ```autohotkey
 #Include HelpToolTips.ahk
 
-EditControl_TT := "Edit help message here"
-DDLControl_TT  := "Another for dropdown list"
-HelpToolTips()
+Messages := []
+Messages["EditControl"] := "Edit help message here"
+Messages["DDLControl"]  := "Another for dropdown list"
+HelpToolTips( Messages )
 
 Gui, Add, Text,, Please enter your name:
 Gui, Add, Edit, vEditControl
