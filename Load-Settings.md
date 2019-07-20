@@ -7,8 +7,12 @@
 
 AL := LoadSettings()
 
-For key, value in AL
-    MsgBox %key% = %value%
+For keys, values in AL
+{
+    MsgBox key: %keys%
+    For key, value in values
+        MsgBox %key% = %value%
+}
 
 ExitApp
 ```
@@ -29,9 +33,14 @@ Index = 2
 
 ## Output _(MsgBox)_
 ```
-Excel_Extension = xlsx
-Excel_Index = 11
-Excel_Title = CAFE
-Log_Index = 2
-Word_Template = CAFE.docx
+key: Excel
+Extension = xlsx
+Index = 11
+Title = CAFE
+
+key: Log
+Index = 2
+
+key: Word
+Template = CAFE.docx
 ```
