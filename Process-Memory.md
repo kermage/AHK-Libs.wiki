@@ -6,7 +6,7 @@
 
 WinGet, ePID, PID, % "[Example Process]"
 
-PM := new ProcessMemory( ePID )
+ProcMem := new ProcessMemory( ePID )
 
 MsgBox % ProcMem.Read( 0x00690500 )
 MsgBox % ProcMem.Read_String( 0x05154B68, 10 )
